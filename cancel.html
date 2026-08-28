@@ -100,6 +100,30 @@
       border-radius: 50%;
     }
 
+    footer {
+      margin-top: 30px;
+      padding-top: 22px;
+      border-top: 1px solid #eee9e2;
+      color: #697282;
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    footer span {
+      display: block;
+      margin-top: 4px;
+      color: #8a919c;
+      font-size: 12px;
+    }
+
+    footer a {
+      color: #a45112;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
     @media (max-width: 480px) {
       main { padding: 40px 24px; border-radius: 22px; }
       .icon { width: 78px; height: 78px; }
@@ -114,9 +138,13 @@
       </svg>
     </div>
     <h1>Betalingen ble avbrutt</h1>
-    <p>Betalingen ble ikke fullført. Du kan lukke denne siden og prøve igjen senere.</p>
-    <p class="translation" lang="en"><strong>Payment cancelled</strong>The payment was not completed. You can close this page and try again later.</p>
+    <p>Betalingen ble ikke fullført, og bildet blir derfor ikke skrevet ut. Du kan lukke denne siden og prøve på nytt i fotoboksen.</p>
+    <p class="translation" lang="en"><strong>Payment cancelled</strong>The payment was not completed, so your photo will not be printed. You can close this page and try again at the photo booth.</p>
     <div class="status"><span class="dot"></span>Operasjonen ble avbrutt</div>
+    <footer>
+      Problemer med utskriften? Kontakt oss på <a href="mailto:vadazer@gmail.com">vadazer@gmail.com</a>.
+      <span lang="en">Having trouble with your print? Contact us at <a href="mailto:vadazer@gmail.com">vadazer@gmail.com</a>.</span>
+    </footer>
   </main>
 </body>
 </html>
